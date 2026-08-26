@@ -3,11 +3,6 @@
 A production-quality full-stack developer portfolio built with React (Vite), Tailwind CSS,
 Framer Motion, and an Express + MongoDB backend for the contact form.
 
-> ⚠️ **Before you run this**: this project was generated in an environment with no
-> internet access, so `npm install` was never actually executed or tested here. The
-> code is complete and standard, but the very first thing you should do locally is
-> `npm install` in both folders and fix any version-specific issues that come up —
-> see **Known limitations** at the bottom.
 
 ---
 
